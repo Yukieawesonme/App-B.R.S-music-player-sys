@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">B.R.S music player</string>
+    <string name="tab_library">Biblioteca</string>
+    <string name="tab_playlists">Playlists</string>
+    <string name="permission_title">Acesso às Músicas</string>
+    <string name="permission_desc">Permita o acesso ao armazenamento para listar e reproduzir suas músicas locais.</string>
+    <string name="btn_grant_permission">Permitir Acesso</string>
+    <string name="btn_new_playlist">+ Nova Playlist</string>
+    <string name="no_music_found">Nenhuma música encontrada no dispositivo.</string>
+    <string name="no_playlists">Nenhuma playlist criada ainda.</string>
+    <string name="nothing_playing">Nenhuma música tocando</string>
+    <string name="select_track">Toque em uma música para iniciar</string>
+</resources>
