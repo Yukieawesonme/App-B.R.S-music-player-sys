@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Fundo Escuro Neon -->
+    <path
+        android:fillColor="#0B0F19"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Cabelo Traseiro / Volume Azul Ciano -->
+    <path
+        android:fillColor="#00F0FF"
+        android:pathData="M44,20 C64,14 86,26 92,46 C96,62 88,80 72,86 C60,90 48,82 44,76 C40,70 38,56 44,20 Z" />
+
+    <!-- Cabelo Vermelho / Carmesim Dinâmico -->
+    <path
+        android:fillColor="#FF0055"
+        android:pathData="M34,36 C34,22 48,16 62,20 C76,24 84,38 82,56 C80,72 68,84 52,82 C38,80 34,60 34,36 Z" />
+
+    <!-- Mecha Frontal Ciano -->
+    <path
+        android:fillColor="#00FFFF"
+        android:pathData="M52,18 C64,18 78,28 82,44 C78,40 68,36 56,38 Z" />
+
+    <!-- Arco de Headphone Superior -->
+    <path
+        android:fillColor="#1F242D"
+        android:strokeColor="#00F0FF"
+        android:strokeWidth="3"
+        android:pathData="M32,46 C32,24 50,16 54,16 C58,16 76,24 76,46" />
+
+    <!-- Rosto / Pele (Tom Iluminado) -->
+    <path
+        android:fillColor="#2A2F3D"
+        android:pathData="M42,40 C42,32 50,28 58,28 C66,28 72,34 72,44 L70,62 C68,72 60,76 52,76 C44,76 42,66 42,56 Z" />
+
+    <!-- Rosto Sombreado Estilo Anime -->
+    <path
+        android:fillColor="#1A1E29"
+        android:pathData="M58,28 C66,28 72,34 72,44 L70,62 C68,72 60,76 52,76 L52,28 Z" />
+
+    <!-- Olho Determinado (Brilho Ciano) -->
+    <path
+        android:fillColor="#00FFFF"
+        android:pathData="M58,48 L68,46 L66,50 L58,50 Z" />
+
+    <!-- Cachecol / Gola Roxa Envolvente -->
+    <path
+        android:fillColor="#7B2CBF"
+        android:pathData="M26,72 C34,64 74,64 82,72 C86,76 82,90 54,92 C26,90 22,76 26,72 Z" />
+    <path
+        android:fillColor="#9D4EDD"
+        android:pathData="M32,76 C42,70 66,70 76,76 C78,82 70,88 54,88 C38,88 30,82 32,76 Z" />
+
+    <!-- Fone de Ouvido Esquerdo (Earcup) -->
+    <path
+        android:fillColor="#11151C"
+        android:strokeColor="#00F0FF"
+        android:strokeWidth="2.5"
+        android:pathData="M24,46 L34,44 C36,44 37,46 37,48 L37,64 C37,66 36,68 34,68 L24,66 C22,66 21,64 21,62 L21,50 C21,48 22,46 24,46 Z" />
+
+</vector>
