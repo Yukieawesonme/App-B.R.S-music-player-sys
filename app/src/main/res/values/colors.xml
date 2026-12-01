@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0F111A</color>
+    <color name="bg_surface">#1A1D2E</color>
+    <color name="bg_card">#23273D</color>
+    <color name="accent_primary">#7C4DFF</color>
+    <color name="accent_secondary">#00E5FF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A0A6C0</color>
+    <color name="divider">#2E334D</color>
+</resources>
