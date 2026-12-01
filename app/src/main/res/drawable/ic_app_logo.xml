@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    
+    <!-- Fundo Escuro Noturno -->
+    <path
+        android:fillColor="#0A0612"
+        android:pathData="M0,0h512v512h-512z" />
+    
+    <!-- Cachecol / Gola Roxa Inferior (camada base) -->
+    <path
+        android:fillColor="#38006B"
+        android:pathData="M90,440C110,390 145,360 190,345C235,330 285,340 325,370C360,395 390,430 410,470C340,500 260,510 190,490C150,478 115,462 90,440Z" />
+    <path
+        android:fillColor="#6A1B9A"
+        android:pathData="M130,410C155,380 195,365 240,360C285,355 330,370 365,400C330,430 280,450 230,440C190,432 155,422 130,410Z" />
+
+    <!-- Corpo / Gola Branca e Roupas -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M190,490C260,510 340,500 410,470C430,510 380,512 256,512C160,512 150,500 190,490Z" />
+
+    <!-- Contorno / Rosto e Cabeça -->
+    <path
+        android:fillColor="#D7CCC8"
+        android:pathData="M230,160C210,180 205,210 215,250C225,290 250,330 290,350C330,370 375,360 400,320C425,280 435,220 410,180C385,140 330,120 280,130C255,135 240,145 230,160Z" />
+
+    <!-- Cabelo Ciano / Azul Vibrante (Lado Direito / Ventania) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M280,130C340,120 400,150 440,210C470,255 490,310 475,360C465,390 440,415 410,430C375,445 320,440 280,415C330,420 380,400 410,360C440,320 445,260 415,215C385,170 330,150 280,130Z" />
+
+    <!-- Cabelo Azul Profundo (Topo / Traseira) -->
+    <path
+        android:fillColor="#0097A7"
+        android:pathData="M220,150C240,110 290,80 350,85C410,90 460,135 480,190C460,140 400,105 340,100C290,95 245,115 220,150Z" />
+
+    <!-- Mechas Carmesim / Magenta em Destaque -->
+    <path
+        android:fillColor="#FF1744"
+        android:pathData="M220,150C200,175 190,210 195,250C200,285 220,325 250,355C230,320 215,280 215,240C215,200 225,170 240,145C232,146 225,148 220,150Z" />
+
+    <!-- Franja e Cabelo Frontal -->
+    <path
+        android:fillColor="#00B8D4"
+        android:pathData="M190,200C180,240 190,290 220,330C250,370 290,390 330,390C290,390 240,370 210,330C180,290 175,235 190,200Z" />
+
+    <!-- Fone de Ouvido (Headphone) de Alta Fidelidade -->
+    <!-- Arco do Fone -->
+    <path
+        android:strokeColor="#78909C"
+        android:strokeWidth="18"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M170,300C140,240 145,170 190,130C235,90 310,90 350,110" />
+    
+    <!-- Concha Auricular Esquerda (Ear Cup) -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M140,270C125,270 115,285 120,305C125,330 140,365 165,385C180,395 195,380 190,360C180,320 165,290 150,275C146,271 143,270 140,270Z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M145,285C138,285 133,295 137,310C140,325 150,350 165,365C172,370 178,360 175,350C168,325 158,305 150,292C148,288 146,285 145,285Z" />
+
+</vector>
